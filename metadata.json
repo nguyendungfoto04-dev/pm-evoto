@@ -1,0 +1,6 @@
+{
+  "name": "Evoto Preview Export",
+  "description": "Windows desktop-style utility interface for scanning and exporting Evoto workspace preview photos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
